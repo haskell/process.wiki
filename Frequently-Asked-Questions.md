@@ -1,6 +1,3 @@
-FAQ
-===
-
 **There is a several second delay before results appear when running** ```runInteractiveCommand``` **or similar with stdin. How do I eliminate this delay?**
 
 This can occur due to not *terminating* a process handle, or not closing a stdin handle after a call to a method such as ```runInteractiveCommand```. 
